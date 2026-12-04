@@ -15,10 +15,8 @@ notification_service/
 
 ## Prerequisites & Setup
 
-1. Navigate to the `notification_service` directory:
-   ```powershell
-   cd C:\Users\muhse\Projects\CS361\notification_service
-   ```
+1. Clone the repository to your local environment and navigate to the `notification_service` directory.
+
 2. Create and activate a Python virtual environment:
 
    **Windows (PowerShell):**
