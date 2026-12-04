@@ -1,0 +1,17 @@
+{
+  "default_channel": "email",
+  "channels": {
+    "email": {
+      "enabled": true,
+      "template": "[Task Reminder] To {recipient}: {message} (Due: {due_date})"
+    },
+    "sms": {
+      "enabled": true,
+      "template": "Reminder ({due_date}): {message}"
+    },
+    "in_app": {
+      "enabled": true,
+      "template": "{message} — Due {due_date}"
+    }
+  }
+}
